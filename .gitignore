@@ -1,0 +1,6 @@
+CMakeLists.txt
+KR2_10_1_Martynenko
+KR2_10_2_Martynenko
+.idea/
+cmake-build-debug/
+main.cpp
